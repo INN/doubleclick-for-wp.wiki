@@ -1,4 +1,4 @@
-# ![Screenshot](img/dfw.png) DoubleClick for WordPress
+# ![Screenshot](https://github.com/INN/doubleclick-for-wp/raw/master/docs/img/dfw.png) DoubleClick for WordPress
 
 Serve DoubleClick ads natively in WordPress. Built to make serving responsive ads easy.
 
@@ -24,7 +24,7 @@ Under _Settings > DoubleClick for WordPress_ update the field with your network 
 
 **NOTE:** Both Network Code and Breakpoints may be defined by a developer within the WordPress theme. If a developer already defined these values within the theme, a user will know based on their display in the plugin Settings page.
 
-![Screenshot](img/network-code.png)
+![Screenshot](https://github.com/INN/doubleclick-for-wp/raw/master/docs/img/network-code.png)
 
 #### __2.2 Placing Advertisements__ —
 
@@ -32,7 +32,7 @@ Advertisements are placed in two ways.
 
 ##### 1. Via Reusable Widget
 
-![Screenshot](img/widget.png)
+![Screenshot](https://github.com/INN/doubleclick-for-wp/raw/master/docs/img/widget.png)
 
  * The __identifier__ field is the name of a line item in DoubleClick for Publishers. If an line item with the same identifier in DoubleClick matches the identifier set in the widget, the ad will load (subject to conditional targeting set in DFP admin). If the identifier is blank or doesn't match a line item in DFP, the plugin attempts to load inventory from anywhere in the DFP account.
 
