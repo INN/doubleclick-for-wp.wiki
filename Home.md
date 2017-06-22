@@ -44,8 +44,8 @@ Advertisements are placed in two ways.
 
 ##### 2. Via Theme Function
 
-See [Developer API](Developer-API.md) documentation.
+See [Developer API](Developer-API) documentation.
 
 ## 3. Is that it?
 
-Nope! Next [configure targeting](Targeting.md) and advanced users may look at the [developer api](developer-api/).
+Nope! Next [configure targeting](Targeting.md) and advanced users may look at the [developer api](Developer-API).
